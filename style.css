@@ -1,0 +1,33 @@
+body{
+    background: #FFAE00;
+    background: linear-gradient(90deg, rgba(255, 174, 0, 1) 0%, rgba(249, 232, 102, 1) 50%);
+    font-family: "Exo 2", sans-serif;    
+}
+
+.container {
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 4rem 1rem;
+  gap:2rem;
+}
+
+.box{
+  display: flex;
+  padding: 3rem;
+  border-radius: 1.5rem; 
+  box-shadow: 0 0 8px rgba(248, 233, 28, 0.6);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.img{
+  width:250px;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+.food-name{
+  text-align: center;
+  font-size: 1.5rem;
+  padding-top: 1rem;
+}
